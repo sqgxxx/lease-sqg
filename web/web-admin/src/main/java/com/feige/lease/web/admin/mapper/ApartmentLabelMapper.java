@@ -2,6 +2,9 @@ package com.feige.lease.web.admin.mapper;
 
 import com.feige.lease.model.entity.ApartmentLabel;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.feige.lease.model.entity.LabelInfo;
+
+import java.util.List;
 
 /**
 * @author liubo
@@ -11,6 +14,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 */
 public interface ApartmentLabelMapper extends BaseMapper<ApartmentLabel> {
 
+    List<LabelInfo> selectListByApartmentId(Long id);
 }
 
 

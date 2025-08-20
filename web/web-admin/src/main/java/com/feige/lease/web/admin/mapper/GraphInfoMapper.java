@@ -3,6 +3,9 @@ package com.feige.lease.web.admin.mapper;
 import com.feige.lease.model.entity.GraphInfo;
 import com.feige.lease.model.enums.ItemType;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.feige.lease.web.admin.vo.graph.GraphVo;
+
+import java.util.List;
 
 /**
 * @author liubo
@@ -12,6 +15,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 */
 public interface GraphInfoMapper extends BaseMapper<GraphInfo> {
 
+    List<GraphVo> selectListByItemTypeAndId(ItemType itemType, Long itemId);
 }
 
 

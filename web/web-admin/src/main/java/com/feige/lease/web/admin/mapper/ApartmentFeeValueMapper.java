@@ -2,6 +2,9 @@ package com.feige.lease.web.admin.mapper;
 
 import com.feige.lease.model.entity.ApartmentFeeValue;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.feige.lease.web.admin.vo.fee.FeeValueVo;
+
+import java.util.List;
 
 /**
 * @author liubo
@@ -11,6 +14,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 */
 public interface ApartmentFeeValueMapper extends BaseMapper<ApartmentFeeValue> {
 
+    List<FeeValueVo> selectListByApartmentId(Long id);
 }
 
 

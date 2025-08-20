@@ -1,8 +1,11 @@
 package com.feige.lease.web.admin.mapper;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.feige.lease.model.entity.ApartmentInfo;
 import com.feige.lease.model.enums.LeaseStatus;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.feige.lease.web.admin.vo.apartment.ApartmentItemVo;
+import com.feige.lease.web.admin.vo.apartment.ApartmentQueryVo;
 
 /**
 * @author liubo
@@ -12,6 +15,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 */
 public interface ApartmentInfoMapper extends BaseMapper<ApartmentInfo> {
 
+    IPage<ApartmentItemVo> pageItem(IPage<ApartmentItemVo> page, ApartmentQueryVo queryVo);
 }
 
 

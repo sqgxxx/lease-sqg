@@ -13,7 +13,13 @@ import com.baomidou.mybatisplus.core.metadata.IPage;
 * @Entity com.feige.lease.model.RoomInfo
 */
 public interface RoomInfoMapper extends BaseMapper<RoomInfo> {
-
+    /**
+     * 分页查询房间列表
+     * @param page
+     * @param queryVo
+     * @return
+     */
+    IPage<RoomItemVo> pageRoomItem(IPage<RoomItemVo> page, RoomQueryVo queryVo);
 }
 
 

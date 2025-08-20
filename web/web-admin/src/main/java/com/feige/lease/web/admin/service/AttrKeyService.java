@@ -2,6 +2,9 @@ package com.feige.lease.web.admin.service;
 
 import com.feige.lease.model.entity.AttrKey;
 import com.baomidou.mybatisplus.extension.service.IService;
+import com.feige.lease.web.admin.vo.attr.AttrKeyVo;
+
+import java.util.List;
 
 /**
 * @author liubo
@@ -9,5 +12,9 @@ import com.baomidou.mybatisplus.extension.service.IService;
 * @createDate 2023-07-24 15:48:00
 */
 public interface AttrKeyService extends IService<AttrKey> {
-
+    /**
+     * 查询全部属性名称和属性值列表
+     * @return
+     */
+    List<AttrKeyVo> listAttrInfo();
 }
