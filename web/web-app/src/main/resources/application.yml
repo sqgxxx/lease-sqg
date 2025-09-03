@@ -25,3 +25,7 @@ mybatis-plus:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
     # 驼峰映射
     map-underscore-to-camel-case: true
+
+#做打平处理
+springdoc:
+  default-flat-param-object: true
