@@ -1,7 +1,10 @@
 package com.feige.lease.web.admin.mapper;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.feige.lease.model.entity.LeaseAgreement;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.feige.lease.web.admin.vo.agreement.AgreementQueryVo;
+import com.feige.lease.web.admin.vo.agreement.AgreementVo;
 
 /**
 * @author liubo
@@ -11,6 +14,13 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 */
 public interface LeaseAgreementMapper extends BaseMapper<LeaseAgreement> {
 
+    /**
+     * 分页查询租约信息
+     * @param page
+     * @param queryVo
+     * @return
+     */
+    IPage<AgreementVo> pageAgreementByQuery(IPage<AgreementVo> page, AgreementQueryVo queryVo);
 }
 
 
